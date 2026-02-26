@@ -26,7 +26,6 @@ class ReviewViewController: UIViewController {
 			present(alert, animated: true)
 			return
 		}
-		performSegue(withIdentifier: "Unwind To Home", sender: self)
 	}
 	
 	func updateStars() {

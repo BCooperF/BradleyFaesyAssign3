@@ -26,9 +26,11 @@
                                     <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="60" id="aAB-mT-rRZ"/>
                                 </constraints>
                                 <state key="normal" title="Button"/>
-                                <buttonConfiguration key="configuration" style="filled" title="Penut Butter Cookies"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Penut Butter Cookies">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="28"/>
+                                </buttonConfiguration>
                                 <connections>
-                                    <segue destination="Ln8-MR-sjR" kind="show" identifier="showCookie" id="aB2-BW-lOD"/>
+                                    <segue destination="Ln8-MR-sjR" kind="show" identifier="showCookie" id="ljV-hR-nPy"/>
                                 </connections>
                             </button>
                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="3Rw-ps-T0Y">
@@ -38,7 +40,9 @@
                                     <constraint firstAttribute="height" constant="60" id="niY-Zo-s8q"/>
                                 </constraints>
                                 <state key="normal" title="Button"/>
-                                <buttonConfiguration key="configuration" style="filled" title="French Toast Sticks"/>
+                                <buttonConfiguration key="configuration" style="filled" title="French Toast Sticks">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="28"/>
+                                </buttonConfiguration>
                                 <connections>
                                     <action selector="frenchToastSticksTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="ELb-0A-GWj"/>
                                 </connections>
@@ -50,9 +54,11 @@
                                     <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="60" id="w3w-e0-TGQ"/>
                                 </constraints>
                                 <state key="normal" title="Button"/>
-                                <buttonConfiguration key="configuration" style="filled" title="Lemon Cake"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Lemon Cake">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="28"/>
+                                </buttonConfiguration>
                                 <connections>
-                                    <action selector="lemonCakeTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="5nE-F2-ros"/>
+                                    <action selector="lemonCakeTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="CS5-nX-Kdt"/>
                                 </connections>
                             </button>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Your Rating: - / 5" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ah4-B8-nwU">
@@ -62,7 +68,7 @@
                                     <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="60" id="Gw5-02-jSJ"/>
                                     <constraint firstAttribute="height" constant="60" id="dwI-gh-OTv"/>
                                 </constraints>
-                                <fontDescription key="fontDescription" type="system" pointSize="43"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="25"/>
                                 <nil key="textColor"/>
                                 <nil key="highlightedColor"/>
                             </label>
@@ -73,9 +79,11 @@
                                     <constraint firstAttribute="height" constant="60" id="GlY-hz-5Jd"/>
                                 </constraints>
                                 <state key="normal" title="Button"/>
-                                <buttonConfiguration key="configuration" style="filled" title="Rate Your Experience!"/>
+                                <buttonConfiguration key="configuration" style="filled" title="Rate Your Experience!">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="25"/>
+                                </buttonConfiguration>
                                 <connections>
-                                    <segue destination="hFK-vc-DRu" kind="show" id="lNd-FK-h9s"/>
+                                    <segue destination="hFK-vc-DRu" kind="show" id="5Ig-zl-CQ9"/>
                                 </connections>
                             </button>
                         </subviews>
@@ -105,11 +113,11 @@
                     </view>
                     <navigationItem key="navigationItem" title="Recipe Book" largeTitleDisplayMode="always" id="Ys3-c6-uY7"/>
                     <connections>
-                        <outlet property="cakeButton" destination="6Vx-Er-8Wq" id="XnR-iv-iVB"/>
-                        <outlet property="cookieButton" destination="FWS-is-xpY" id="kRR-ev-LUx"/>
-                        <outlet property="ratingButton" destination="0Bg-mQ-6Pv" id="Q5o-dC-h6a"/>
-                        <outlet property="ratingLabel" destination="Ah4-B8-nwU" id="frK-OY-mep"/>
-                        <outlet property="toastButton" destination="3Rw-ps-T0Y" id="hSI-Tv-OJ1"/>
+                        <outlet property="cakeButton" destination="6Vx-Er-8Wq" id="jYm-Jt-YEE"/>
+                        <outlet property="cookieButton" destination="FWS-is-xpY" id="L1o-f4-UO4"/>
+                        <outlet property="ratingButton" destination="0Bg-mQ-6Pv" id="ccR-oy-yC4"/>
+                        <outlet property="ratingLabel" destination="Ah4-B8-nwU" id="nZg-X0-Xqc"/>
+                        <outlet property="toastButton" destination="3Rw-ps-T0Y" id="oST-OU-LKQ"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
@@ -167,10 +175,9 @@
                     </view>
                     <navigationItem key="navigationItem" id="9kd-L7-62j"/>
                     <connections>
-                        <outlet property="dishImage" destination="ckl-FC-9No" id="h3l-4y-oYs"/>
-                        <outlet property="dishImageView" destination="ckl-FC-9No" id="kvt-uv-mxB"/>
-                        <outlet property="dishLabel" destination="HTL-Lo-Ult" id="khJ-pW-cCg"/>
-                        <outlet property="dishRecipe" destination="woc-w3-kTP" id="ugj-lN-AYF"/>
+                        <outlet property="dishImageView" destination="ckl-FC-9No" id="vrh-SH-2v2"/>
+                        <outlet property="dishLabel" destination="HTL-Lo-Ult" id="Cwk-Kp-cCp"/>
+                        <outlet property="dishTextView" destination="woc-w3-kTP" id="QlV-2w-WcS"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="miw-yn-kwX" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
@@ -180,7 +187,7 @@
         <!--Review View Controller-->
         <scene sceneID="4nu-Bx-r1y">
             <objects>
-                <viewController id="hFK-vc-DRu" customClass="ReviewViewController" customModule="BradleyFaesyAssign3" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController storyboardIdentifier="ReviewViewController" id="hFK-vc-DRu" customClass="ReviewViewController" customModule="BradleyFaesyAssign3" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="Kx4-ht-Oag">
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
@@ -251,7 +258,7 @@
                                 <buttonConfiguration key="configuration" style="filled" title="Submit Review"/>
                                 <connections>
                                     <action selector="submitTapped:" destination="hFK-vc-DRu" eventType="touchUpInside" id="KAO-Eh-gzY"/>
-                                    <segue destination="6D1-4C-Iht" kind="unwind" unwindAction="unwindToHome:" id="IOt-9s-ygs"/>
+                                    <segue destination="6D1-4C-Iht" kind="unwind" unwindAction="unwind:" id="Ugn-gM-aKO"/>
                                 </connections>
                             </button>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Rate the recipe" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="i9Y-Sz-cXg">
@@ -324,7 +331,7 @@
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
         </systemColor>
         <systemColor name="systemGray5Color">
-            <color red="0.89803921568627454" green="0.89803921568627454" blue="0.91764705882352937" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <color red="0.8980392157" green="0.8980392157" blue="0.91764705879999997" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
     </resources>
 </document>

@@ -29,8 +29,9 @@ class DetailViewController: UIViewController {
 		if segue.identifier == "showCookie"{
 			let vc = segue.destination as! DetailViewController
 			
-			vc.dishName = "Penut Butter Cookie"
-			vc.dishImage = UIImage(named: "Penut Butter Cookie")
+			
+			vc.dishName = "Peanut Butter Cookie"
+			vc.dishImage = UIImage(named: "Peanut Butter Cookie")
 			vc.dishText = "Food"
 		}
 	}
